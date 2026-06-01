@@ -1,2 +1,2 @@
 #TinyHASH
-For ESP32 Devices
+For ESP32 Devices (general use)
